@@ -1,0 +1,96 @@
+
+
+body {
+color: #111111;
+margin: 0;
+padding: 40px 20px;
+justify-content: center;
+}
+#abram{
+height:300px;
+width:250px;
+border-radius:20px;
+margin:10px 10px 20px 15px;
+hover:red;
+}
+h1{
+ color:red;
+ }
+ #H1{
+ items:center;
+ justify-content:center;
+ margin-bottom:10px;
+ }
+
+#pricing-wrapper {
+width: 100%;
+max-width: 1100px;
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 36px;
+align-items: start;
+}
+
+
+#taxi-card, #economy-card, #business-card {
+text-align: left;
+padding: 8px 4px;
+}
+
+
+#taxi-title, #economy-title, #business-title {
+font-size: 26px;
+margin: 6px 0 10px 0;
+font-weight: 700;
+}
+
+
+#taxi-image, #economy-image, #business-image {
+height: 150px;
+display: flex;
+align-items: center;
+justify-content: center;
+margin-bottom: 12px;
+}
+
+
+#taxi-image img, #economy-image img, #business-image img {
+width: 100%;
+max-width: 280px;
+border-radius: 10px;
+}
+
+
+#taxi-subtitle, #economy-subtitle, #business-subtitle {
+font-size: 16px;
+margin: 6px 0 8px 0;
+font-weight: 600;
+}
+
+
+#taxi-features, #economy-features, #business-features {
+list-style: disc inside;
+color: #6b6b6b;
+margin: 0;
+padding: 0 6px;
+line-height: 1.6;
+font-size: 15px;
+}
+
+
+#taxi-features li, #economy-features li, #business-features li {
+margin: 6px 0;
+}
+
+
+#taxi-image img { border: 2px solid #d9cfc3; }
+#economy-image img { border: 2px solid #c9ced3; }
+#business-image img { border: 2px solid #0b0b0b; }
+
+
+@media (max-width: 900px) {
+#pricing-wrapper {
+grid-template-columns: 1fr;
+gap: 22px;
+}
+}
